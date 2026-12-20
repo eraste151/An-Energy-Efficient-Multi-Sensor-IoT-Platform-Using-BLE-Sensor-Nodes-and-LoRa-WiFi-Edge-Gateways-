@@ -1,0 +1,7 @@
+method,detected,missed,false_alarm_healthy,premature_alarm,recall,precision,mean_delay_min
+Full QChainMED logic,3,0,0,0,1.0,1.0,0.06
+No median filter,1,0,2,2,0.33,0.2,-2.0
+No tolerance zone (naive 2–8 °C rule),0,0,2,3,0.0,0.0,
+Ideal BLE link (no packet loss),3,0,0,0,1.0,1.0,-0.17
+Shorter tau_max = 1 h,1,0,1,2,0.33,0.25,-1.0
+Longer tau_max = 8 h,2,1,0,0,0.67,1.0,-0.42
